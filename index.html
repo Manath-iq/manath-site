@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intelligent Daily Routine Automation</title>
+  <meta name="description" content="Complete Business Automation. We Handle All Tasks. You Relax. Our SaaS product takes over all exhausting operational activities.">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Load Playfair Display (editorial serif), Great Vibes (signature script), and Plus Jakarta Sans (clean geometric sans) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- GSAP CDN for smooth animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Main Hero Container -->
+  <main class="hero-container" id="heroContainer">
+    <!-- Background overlay structure nested inside the hero container to support scrolling -->
+    <div class="background-wrapper">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="noise-overlay"></div>
+    </div>
+    
+    <!-- Foreground content wrapper for parallax effect -->
+    <div class="hero-foreground-wrapper" id="heroForeground">
+      <!-- Header / Navigation -->
+      <header class="navbar" id="navbar">
+        <div class="logo">
+          <svg class="logo-icon" viewBox="0 0 265 263" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M187.174 130.282L264.631 160.955L228.528 227.315L158.866 174.102L172.416 261.196L97.7881 262.571L107.415 177.29L40.48 231.526L1.95623 166.542L84.2015 132.926L-3.30189e-05 100.883L36.1175 35.2698L105.71 84.7515L92.9757 1.37498L167.603 -1.12838e-05L157.99 86.0279L224.165 31.0586L262.661 94.5507L187.174 130.282Z" fill="currentColor"/>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-line">God Bless Design</span>
+            <span class="logo-line">Where Digital Becomes Divine</span>
+            <span class="logo-line highlighted">manath</span>
+          </div>
+        </div>
+        
+        <div class="nav-action">
+          <a href="#get-started" class="btn-get-started" id="btnGetStarted">
+            <span class="btn-text">GET STARTED</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Content Grid -->
+      <div class="hero-content">
+        <!-- Left side: Detailed SaaS explanation paragraphs -->
+        <div class="paragraphs-col">
+          <div class="para-wrap">
+            <p class="hero-desc">
+              <span class="highlight-text block-title">We create digital experiences that feel timeless.</span>
+              Every interface is crafted with precision, emotion, and obsessive attention to detail — transforming ordinary websites into immersive visual worlds.
+            </p>
+          </div>
+          <div class="para-wrap">
+            <p class="hero-desc">
+              From web design and creative direction to full brand identity systems, we build aesthetics that elevate perception and make brands unforgettable.
+            </p>
+          </div>
+          <div class="para-wrap">
+            <p class="hero-desc">
+              <span class="highlight-text block-title small-margin">Design is no longer just functionality.</span>
+              It is atmosphere, emotion, status, and presence.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right side: Cinematic high-contrast title -->
+        <div class="title-col">
+          <h1 class="hero-title" id="heroTitle">
+            <span class="title-line">
+              <span class="word">The</span> <span class="word">Renaissance</span>
+            </span>
+            <span class="title-line">
+              <span class="word">Of</span> <span class="word">Modern</span>
+            </span>
+            <span class="title-line font-accent">
+              <span class="word">Digital</span> <span class="word">Aesthetics.</span>
+            </span>
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fluffy cloud transition divider overlapping the section boundary -->
+    <img src="assets/cloud.png" class="cloud-divider" id="cloudDivider" alt="">
+  </main>
+
+  <!-- Red Section -->
+  <section class="red-section" id="redSection">
+    <div class="red-content">
+      <!-- Centered Logo -->
+      <div class="red-logo animate-on-scroll scale-in" id="redLogo">
+        <svg viewBox="0 0 265 263" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M187.174 130.282L264.631 160.955L228.528 227.315L158.866 174.102L172.416 261.196L97.7881 262.571L107.415 177.29L40.48 231.526L1.95623 166.542L84.2015 132.926L-3.30189e-05 100.883L36.1175 35.2698L105.71 84.7515L92.9757 1.37498L167.603 -1.12838e-05L157.99 86.0279L224.165 31.0586L262.661 94.5507L187.174 130.282Z" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <!-- Centered Uppercase taglines -->
+      <div class="red-tagline-wrap animate-on-scroll slide-up">
+        <p class="red-tagline">
+          WE CREATE DIGITAL EXPERIENCES<br>
+          THAT FEEL TIMELESS<br>
+          AND TURN MODERN BRANDS INTO VISUAL ICONS
+        </p>
+      </div>
+
+      <!-- Large calligraphic signature "G.B.D." -->
+      <div class="red-signature animate-on-scroll fade-scale" id="redSignature">G.B.D.</div>
+
+      <!-- Centered narrative copy blocks -->
+      <div class="red-desc-wrap animate-on-scroll slide-up">
+        <p class="red-desc">
+          I Was Tired Of Websites That Felt Empty And Forgettable.<br>
+          That Is Why I Started Creating Digital Experiences Built With Atmosphere, Emotion, And Obsessive Attention To Detail.
+        </p>
+        <p class="red-desc font-spaced">
+          Design Should Not Only Function.<br>
+          It Should Create Presence, Emotion, And Identity.<br>
+          Every Project Is Crafted To Feel Cinematic, Elegant, And Impossible To Ignore.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-image-wrap animate-on-scroll slide-up">
+      <img src="assets/footer.png" alt="God Bless Design Footer Banner" class="footer-img">
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
